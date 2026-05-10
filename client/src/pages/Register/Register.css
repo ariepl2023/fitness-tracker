@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.register-container {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8f0fe 100%);
+}
+
+.register-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px;
+  align-items: flex-end;
+}
+
+.register-big-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 90px;
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -3px;
+  color: #1a3a6b;
+}
+
+.register-big-text span:nth-child(2) {
+  color: #4a7fd4;
+}
+
+.register-big-text span:nth-child(3) {
+  color: #1a3a6b;
+}
+
+.register-card {
+  background: white;
+  padding: 48px 40px;
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(30, 80, 180, 0.08);
+  width: 100%;
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.register-right {
+  flex: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+}
+
+.register-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a3a6b;
+  text-align: center;
+}
+
+.register-subtitle {
+  font-size: 14px;
+  color: #7a9cc5;
+  text-align: center;
+  margin-top: -12px;
+}
+
+.register-input {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1.5px solid #d0dff5;
+  border-radius: 12px;
+  font-size: 15px;
+  color: #1a3a6b;
+  background: #f7faff;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.register-input:focus {
+  border-color: #4a7fd4;
+  background: white;
+}
+
+.register-input::placeholder {
+  color: #a0b8d8;
+}
+
+.register-button {
+  width: 100%;
+  padding: 14px;
+  background: transparent;
+  color: #1a3a6b;
+  border: 2px solid #4a7fd4;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: color 0.3s;
+  z-index: 1;
+}
+
+.register-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #4a7fd4, #1a3a6b);
+  transition: left 0.3s ease;
+  z-index: -1;
+}
+
+.register-button:hover::before {
+  left: 0;
+}
+
+.register-button:hover {
+  color: white;
+}
+
+.register-error {
+  color: #e05c5c;
+  font-size: 13px;
+  text-align: center;
+}
+
+.register-login {
+  font-size: 14px;
+  color: #7a9cc5;
+  text-align: center;
+}
+
+.register-login span {
+  color: #4a7fd4;
+  cursor: pointer;
+  font-weight: 600;
+}

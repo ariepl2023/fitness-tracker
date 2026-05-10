@@ -1,0 +1,152 @@
+.workout-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.workout-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a3a6b;
+  margin-bottom: 32px;
+}
+
+.workout-form {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 32px rgba(30, 80, 180, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.workout-input,
+.workout-select {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1.5px solid #d0dff5;
+  border-radius: 12px;
+  font-size: 15px;
+  color: #1a3a6b;
+  background: #f7faff;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.workout-input:focus,
+.workout-select:focus {
+  border-color: #4a7fd4;
+  background: white;
+}
+
+.workout-input::placeholder {
+  color: #a0b8d8;
+}
+
+.workout-button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #4a7fd4, #1a3a6b);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    opacity 0.2s,
+    transform 0.1s;
+  margin-top: 8px;
+}
+
+.workout-button:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.workout-success {
+  color: #4a7fd4;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+.exercise-card {
+  background: #f7faff;
+  border: 1.5px solid #d0dff5;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.exercise-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a3a6b;
+}
+
+.exercise-inputs {
+  display: flex;
+  gap: 10px;
+}
+
+.exercise-inputs .workout-input {
+  text-align: center;
+}
+.weight-chart {
+  margin-top: 40px;
+  background: white;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 8px 32px rgba(30, 80, 180, 0.08);
+}
+
+.chart-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a3a6b;
+  margin-bottom: 24px;
+}
+.progress-section {
+  margin-top: 40px;
+}
+
+.exercise-progress {
+  margin-top: 24px;
+  background: white;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 8px 32px rgba(30, 80, 180, 0.08);
+}
+
+.progress-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.stat-card {
+  background: #f7faff;
+  border: 1.5px solid #d0dff5;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-card h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #7a9cc5;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.stat-card p {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a3a6b;
+}
